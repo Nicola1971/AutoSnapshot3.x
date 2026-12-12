@@ -1,9 +1,9 @@
 {
-  "name": "MyExtras",
-  "type": "module",
-  "name_in_evo": "MyExtras",
-  "category": "Manager",
-  "description": "Extras manager for GitHub repositories and JSON catalogs (fork of the Extras module)",
+  "name": "AutoSnapshot 3.x",
+  "type": "plugin",
+  "name_in_evo": "AutoSnapshot 3.x",
+  "category": "Utilities",
+  "description": "Automatic database snapshot backup plugin for Evolution CMS 3.x",
   "author": "Nicola1971",
-  "image": "assets/modules/myextras/thumb.webp"
+  "image": "assets/plugins/AutoSnapshot3x/thumb.webp"
 }
